@@ -1,36 +1,76 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+## 🚀 Next.js Dashboard – Proyecto de Práctica
 
-## Getting Started
+Este proyecto es una aplicación de ejemplo creada con **Next.js (App Router)**, pensada como práctica progresiva para entender cómo se trabaja Next.js en escenarios reales.
 
-First, run the development server:
+La app consume una **API pública** para mostrar usuarios y posts, aplicando buenas prácticas de arquitectura, tipado con TypeScript y separación de responsabilidades.
+
+---
+
+## 🛠️ Tecnologías usadas
+
+- Next.js (App Router)
+- React
+- TypeScript
+- Tailwind CSS
+- API pública (JSONPlaceholder)
+
+---
+
+## 📚 ¿Qué se practica en este proyecto?
+
+A lo largo del desarrollo se trabajan los siguientes conceptos:
+
+### Fundamentos de Next.js
+- App Router vs Pages Router
+- Estructura de carpetas (`app/`, `services/`, `types/`)
+- `page.tsx` y `layout.tsx`
+- Server Components (por defecto)
+- Client Components (`"use client"`)
+
+### Fetch de datos en Server Components
+- Fetch de datos desde el servidor
+- Tipado de respuestas de API
+- Uso de DTOs y transformación de datos
+- Manejo de errores en server
+- Cache y revalidación básica
+- Loading states (`loading.tsx`)
+- Error boundaries (`error.tsx`)
+- Página `not-found.tsx`
+
+### Consumo de APIs externas
+- Uso de APIs públicas reales (users / posts)
+- Services para encapsular lógica de fetch
+- Tipos compartidos (`types/`)
+- Separación entre DTOs y modelos de UI
+- Reutilización de lógica con TypeScript
+
+### Client Components (próximo bloque)
+- Uso de `"use client"`
+- Manejo de estado (`useState`, `useEffect`)
+- Estados de loading / error / success
+- Fetch desde el cliente
+- Formularios simples
+- Interacciones básicas (botones, eventos)
+
+---
+
+## ▶️ Cómo correr el proyecto
+
+Primero, instalá las dependencias:
+
+```bash
+npm install
+```
+
+Luego, ejecutá el servidor de desarrollo:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
+Abrí http://localhost:3000/ en tu navegador para ver la aplicación.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🧠 Objetivo del proyecto
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Este proyecto no busca ser una app final de producción, sino un entorno de aprendizaje realista, donde se practican conceptos que se usan en proyectos laborales con Next.js.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+La idea es ir sumando complejidad de forma progresiva y entender el porqué de cada decisión, no solo hacer que “funcione”.
