@@ -1,33 +1,26 @@
 import { fetchUsers } from "@/services/user.service"
+import UsersFilters from "./UserFilters"
 
 export default async function UsersPage() {
-  const result = await fetchUsers()
+  const users = await fetchUsers()
 
-  if (!result.ok) {
-    throw new Error(result.error)
+  if (!users.ok) {
+    throw new Error(users.error)
   }
 
-  const users = result.data
+// { RESPUESTA DE LA API
+//  ok: boolean
+//  data?: User[]
+//  error?: string
+// }
 
   return (
-    <main className="p-6">
-      <h1 className="text-2xl font-bold mb-4">
-        Usuarios
-      </h1>
-
-      <ul className="space-y-2">
-        {users.map(user => (
-          <li
-            key={user.id}
-            className="bg-white p-4 rounded shadow"
-          >
-            <p className="font-semibold">{user.name}</p>
-            <p className="text-sm text-gray-600">@{user.username}</p>
-            <p className="text-sm">{user.email}</p>
-            <p className="text-sm">{user.phone}</p>
-          </li>
-        ))}
-      </ul>
+    <main className="min-h-screen flex justify-center p-6">
+      <div className="w-full max-w-xl">
+        <h1 className="text-2xl font-bold mb-4">Usuarios</h1>
+        <UsersFilters users={users.data} />
+      </div>
     </main>
+
   )
 }

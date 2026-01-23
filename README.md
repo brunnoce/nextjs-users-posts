@@ -1,6 +1,6 @@
 ## 🚀 Next.js Dashboard – Proyecto de Práctica
 
-Este proyecto es una aplicación de ejemplo creada con **Next.js (App Router)**, pensada como práctica progresiva para entender cómo se trabaja Next.js en escenarios reales.
+Este proyecto es una aplicación de ejemplo creada con **Next.js**, pensada como práctica progresiva para entender cómo se trabaja Next.js en escenarios reales.
 
 La app consume una **API pública** para mostrar usuarios y posts, aplicando buenas prácticas de arquitectura, tipado con TypeScript y separación de responsabilidades.
 
@@ -8,7 +8,7 @@ La app consume una **API pública** para mostrar usuarios y posts, aplicando bue
 
 ## 🛠️ Tecnologías usadas
 
-- Next.js (App Router)
+- Next.js 
 - React
 - TypeScript
 - Tailwind CSS
@@ -44,7 +44,7 @@ A lo largo del desarrollo se trabajan los siguientes conceptos:
 - Separación entre DTOs y modelos de UI
 - Reutilización de lógica con TypeScript
 
-### Client Components (próximo bloque)
+### Client Components 
 - Uso de `"use client"`
 - Manejo de estado (`useState`, `useEffect`)
 - Estados de loading / error / success

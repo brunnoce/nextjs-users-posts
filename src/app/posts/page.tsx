@@ -1,5 +1,6 @@
 import { fetchPosts } from "@/services/post.service"
 import { fetchUsers } from "@/services/user.service"
+import PostsList from "./PostsList"
 
 export default async function PostsPage() {
   const [postsRes, usersRes] = await Promise.all([
@@ -23,17 +24,10 @@ export default async function PostsPage() {
     <main className="p-6">
       <h1 className="text-2xl font-bold mb-4">Posts</h1>
 
-      <ul className="space-y-4">
-        {postsRes.data.map(post => (
-          <li key={post.id} className="bg-white p-4 rounded shadow">
-            <p className="font-semibold">{post.title}</p>
-            <p className="text-sm mb-2">{post.body}</p>
-            <p className="text-sm text-gray-500">
-              Autor: {usersMap.get(post.userId)}
-            </p>
-          </li>
-        ))}
-      </ul>
+      <PostsList
+        posts={postsRes.data}
+        usersMap={usersMap}
+      />
     </main>
   )
 }
