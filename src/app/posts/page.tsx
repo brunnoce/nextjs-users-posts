@@ -8,13 +8,8 @@ export default async function PostsPage() {
     fetchUsers(),
   ])
 
-  if (!postsRes.ok) {
-    throw new Error(postsRes.error)
-  }
-
-  if (!usersRes.ok) {
-    throw new Error(usersRes.error)
-  }
+  if (!postsRes.ok) throw new Error(postsRes.error)
+  if (!usersRes.ok) throw new Error(usersRes.error)
 
   const usersMap = new Map(
     usersRes.data.map(user => [user.id, user.name])
