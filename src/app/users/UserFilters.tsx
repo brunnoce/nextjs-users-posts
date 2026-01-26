@@ -18,16 +18,16 @@ export default function UsersFilters({ users }: Props) {
   return (
     <>
       <div className="flex gap-2 mb-4">
-        <input
+        <input 
           value={search}
           onChange={(e) => setSearch(e.target.value)}
           placeholder="Buscar usuario..."
-          className="border px-3 py-2 rounded"
+          className="border px-3 py-2 rounded w-full focus:outline-none focus:ring-2 focus:ring-blue-500"
         />
 
         <button
           onClick={() => setSearch("")}
-          className="px-3 py-2 border rounded"
+          className="px-3 py-2 border rounded hover:bg-gray-200"
         >
           Limpiar
         </button>

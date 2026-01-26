@@ -15,12 +15,11 @@ export default async function UsersPage() {
 // }
 
   return (
-    <main className="min-h-screen flex justify-center p-6">
+    <main className="min-h-screen flex justify-center px-6 py-10">
       <div className="w-full max-w-xl">
         <h1 className="text-2xl font-bold mb-4">Usuarios</h1>
         <UsersFilters users={users.data} />
       </div>
     </main>
-
   )
 }

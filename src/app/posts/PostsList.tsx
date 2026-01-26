@@ -32,7 +32,7 @@ export default function PostsList({ posts, usersMap }: Props) {
         <div className="mt-6 flex justify-center">
           <button
             onClick={() => setVisibleCount(prev => prev + STEP)}
-            className="px-4 py-2 border rounded"
+            className="px-4 py-2 border rounded hover:bg-gray-200"
           >
             Mostrar más
           </button>
